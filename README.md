@@ -25,3 +25,11 @@ This project was created while completing **Day 11** of Dr. Angela Yu's **100 Da
 ## Technologies
 
 - Python 3
+
+## How to run
+
+```bash
+python main.py
+```
+
+This is my own implementation and solution created while learning Python.
